@@ -1,4 +1,4 @@
-# 🚲 BikeCast (`bikecast`)
+# 🚲 BikeCast (`Previsão de Locações`)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/ML-scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
